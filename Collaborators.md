@@ -1,5 +1,5 @@
 # Authors
-Patrice Williams </br>
-Asadullah Anfishi
-Sabrine Charkaui
-Sirine Charkaui
+* Patrice Williams 
+* Asadullah Anfishi
+* Sabrine Charkaui
+* Sirine Charkaui
