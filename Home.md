@@ -6,7 +6,7 @@ Welcome to the PR1GameProject wiki!
 * Framework: Unity 2D
 * Programming Language: C#
 
-# Brief:
+# Brief
 The character's airplane crashed into the ocean after a storm made the aircraft's engine fail, resulting in them losing control. They wake up on an island and have to find a way to survive and get back home. 
 
 # Requirements
