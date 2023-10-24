@@ -1,2 +1,2 @@
 # Scenes Overview
-[[Designs/PR1GameProject-Features.png|StrandedFeatures]]
+[![Stranded Features](Designs/PR1GameProject-Features.png)]
