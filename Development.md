@@ -1,2 +1,2 @@
 # Scenes Overview
-![Stranded Features]((https://raw.github.com/SabrineC/PR1GameProject/Designs/PR1GameProject-Features.png)
+![StradedFeatures](https://github.com/SabrineC/PR1GameProject/blob/main/Designs/PR1GameProject-Features.png)
