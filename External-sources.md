@@ -27,8 +27,11 @@ https://www.youtube.com/watch?v=rycsXRO6rpI
 https://www.youtube.com/watch?v=whzomFgjT50
 
 ### Enemies:
-https://forum.unity.com/threads/making-npcs-wander-in-2d.524950/
+https://discussions.unity.com/t/how-do-i-make-a-enemy-follow-me/235026/3
 https://www.reddit.com/r/Unity3D/comments/xm76fq/disable_diagonal_following_of_player/?rdt=38841
+
+### Animals:
+https://forum.unity.com/threads/making-npcs-wander-in-2d.524950/
 
 ## Camera follows Player:
 https://www.youtube.com/watch?v=eHUYIasHvG8
