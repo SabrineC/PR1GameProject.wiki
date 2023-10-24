@@ -1,4 +1,3 @@
-# Authors
 * Patrice Williams 
 * Asadullah Anfishi
 * Sabrine Charkaui
