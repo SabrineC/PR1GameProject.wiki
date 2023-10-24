@@ -5,7 +5,7 @@ Here are all the links to tutorials or information we referenced when creating t
 https://www.youtube.com/watch?v=zc8ac_qUXQY
 
 ## Dialogue system 
-(typing out sentences one character at a time) `<br>`
+(typing out sentences one character at a time) <br>
 https://www.youtube.com/watch?v=8oTYabhj248
 
 ## Transition between scenes
