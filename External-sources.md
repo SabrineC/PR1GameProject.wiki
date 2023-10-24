@@ -1,55 +1,55 @@
 # References
 Here are all the links to tutorials or information we referenced when creating the game:
 
-## Start menu:
+## Start menu
 https://www.youtube.com/watch?v=zc8ac_qUXQY
 
-## Dialogue system (typing out sentences one character at a time):
+## Dialogue system (typing out sentences one character at a time)
 https://www.youtube.com/watch?v=8oTYabhj248
 
-## Transition between scenes:
+## Transition between scenes
 https://www.youtube.com/watch?v=SuAwAYDaV5U
-### with timer:
+### with timer
 https://www.youtube.com/watch?v=d7h49NKooKU
 
-## Pause menu:
+## Pause menu
 https://www.youtube.com/watch?v=JivuXdrIHK0
 
-## Tilemaps:
+## Tilemaps
 https://www.youtube.com/watch?v=ryISV_nH8qw
 
-## Sprite Animations:
+## Sprite Animations
 https://learn.unity.com/tutorial/introduction-to-sprite-animations
 https://www.youtube.com/watch?v=rycsXRO6rpI
 
-## Movement:
-### Player:
+## Movement
+### Player
 https://www.youtube.com/watch?v=whzomFgjT50
 
-### Enemies:
+### Enemies
 https://discussions.unity.com/t/how-do-i-make-a-enemy-follow-me/235026/3
 https://www.reddit.com/r/Unity3D/comments/xm76fq/disable_diagonal_following_of_player/?rdt=38841
 
-### Animals:
+### Animals
 https://forum.unity.com/threads/making-npcs-wander-in-2d.524950/
 
-## Camera follows Player:
+## Camera follows Player
 https://www.youtube.com/watch?v=eHUYIasHvG8
 
-## Health bar:
+## Health bar
 https://www.youtube.com/watch?v=BLfNP4Sc_iA
 
-## Collider for Map border:
+## Collider for Map border
 https://docs.unity3d.com/Manual/class-EdgeCollider2D.html
 
-## Combat:
+## Combat
 https://www.youtube.com/watch?v=sPiVz1k-fEs
 
-## Inventory:
+## Inventory
 https://www.youtube.com/watch?v=oJAE6CbsQQA
 
 ## Sounds
-### Footsteps:
+### Footsteps
 https://discussions.unity.com/t/how-do-you-create-footstep-sounds-for-a-2d-character/157601
 
 # Visual Assets
@@ -64,7 +64,7 @@ https://www.freepik.com/free-vector/hand-drawn-blood-dripping-background_6513236
 
 https://www.freepik.com/free-vector/flat-football-cup-illustration_36026307.htm#query=trophy%20background%202d&position=7&from_view=search&track=ais
 
-## Tilemaps:
+## Tilemaps
 https://opengameart.org/content/zelda-like-tilesets-and-sprites
 https://opengameart.org/content/overworld-tiles-0
 ### Tilemap Objects
